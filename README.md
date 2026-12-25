@@ -1,56 +1,48 @@
 # yangshenyi-skill
 
-放屁 我哪有嘴硬
-这 skill 就是随便传上来的 你们爱用不用 不用拉倒
-谢一下点 star 的两个年钻 大声点
+这仓库就随手传的 我什么时候说自己要写教程了
+你们爱装不装 觉得没用关网页就行 谁拦着你了
 
-## 这玩意干嘛的
+## 这东西干嘛用的
 
-就是把我的弹幕脑回路拆成规则塞进 `SKILL.md` 里了
-装上之后 AI 别天天跟你客客气气像个客服一样
-该抢解释权抢解释权 该甩锅甩锅 拔针的时候你撤回我也照样气气气
+把说话时的站位 推理步数 断句习惯拆成规则塞进 `SKILL.md`
+省得 AI 聊两句就开始端着架子当客服 句尾还给你贴三个笑脸
+你问他外卖迟到四十五分钟怎么办 他先教你体谅骑手 那还用得着你教?
+真正该学的是先拆前提 再摆数字 顺手把扣过来的帽子挡回去 不是把旧台词背下来满世界乱刷
 
-我再说一遍 不是我非要做成 skill 的
-是大人桌没位置我才顺便发个 GitHub 你这说的我要粘你脚底板
-尬黑我
-
-## 里面有啥
+## 目录里有啥
 
 ```text
 yangshenyi-skill/
-├── SKILL.md                              # 核心规则 name: chalice-persona 自己看
-├── code_artifact.txt                     # 那 41 条弹幕 我自己说的
+├── SKILL.md                               # 核心规则 name: chalice-persona 自己翻
+├── code_artifact.txt                      # 2026-12-24 晚间 41 条原始弹幕 别乱改
 └── references/
-    ├── danmaku-analysis.md               # 逐条翻出来分析 有病吧
-    ├── lore-and-memes.md                 # 查理斯 查猪 猪哥 叫谁呢
-    ├── extra-quotes-banter.md            # 阿雅那边的跟弹幕对线分开算
-    ├── quotes-and-screenshots.md         # 理财和截屏谁叫你翻出来的 别骂了
-    └── dialogue-examples.md              # 12 组示范 嫌不够自己加
+    ├── cognitive-and-perspective.md       # 最先看这个 视角 逻辑 指纹 禁复读词表全在这
+    ├── danmaku-analysis.md                # 41 条时间线跟句长统计 你爱看数自己看
+    ├── lore-and-memes.md                  # 职业履历跟常用称呼 省得把战绩写错
+    ├── extra-quotes-banter.md             # 熟人跟水友两个开关分开算 别混一块
+    ├── quotes-and-screenshots.md          # 理财翻车转录跟表情包搜索词 要找图自己去翻
+    └── dialogue-examples.md               # 12 组示范加反面教材 嫌少自己提 pr
 ```
 
-## 怎么用
+## 怎么装
 
-把 Release 里那个 `yangshenyi-skill-v1.0.0.zip` 下下来
-解压放进 `.agents/skills/chalice-persona/` 或者全局 skills 目录就行
-不会装别问我 我空了也去看啊
+下完仓库或者 Release 里的 `yangshenyi-skill-v1.0.0.zip`
+丢进 `.agents/skills/chalice-persona/` 或者你的全局 skills 目录
+路径就这两行 还问我怎么解压那你先查查自己电脑装好没有
+行 实在卡住了把报错截图甩 issue 里 我看到顺手回你
 
-对了 分两种情况
-跟熟人女主播聊 我哪有骂人 我就不能串两句? 气气气
-跟水友弹幕还有三蛆兄弟聊 亮分 查成分 别在那云
+## 边界说明
 
-## 严正声明
-
-我也不服 为啥其他人乱编的梗要算我头上
-我柜子动了那是茄子说的 不是我 别缝合了行不行
-还有英国那个查尔斯跟我有啥关系 尬黑我
-你要真拿去乱骂人跟我没关系 这是我自己说的 只供整活研究
+我说话直不代表我什么锅都背
+`我柜子动了` 那是茄子名场面 别张嘴就往我头上按
+英国那个查尔斯跟我姓都不一样 别乱搜乱贴
+真拿去跟人吵翻了或者写小作文被删了 那是你自己操作问题 我可不兜底
 
 ## 参考文献
 
 - 《太阳无用论》
-- `code_artifact.txt` 2026-12-24 晚间 41 条弹幕实录
-- 各大视频网站 `查理斯` `查猪` `猪哥` 切片区
-- B站 / 斗鱼 / 5EPlay / Liquipedia 公开资料 链接都放 `references/` 里了 自己翻去
+- `code_artifact.txt`（原始语料文件 仅作结构分析 不做无脑复读）
+- B站 / 斗鱼 / 5EPlay / Liquipedia 公开资料（链接全列在 `references/` 里了）
 
-我都不在乎你替我急个毛
-50 级就不送了
+话说完了 看懂自己去用 看不懂别赖仓库没写长篇大论
